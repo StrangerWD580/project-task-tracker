@@ -1,0 +1,9 @@
+# Сборки, временные файлы и локальные данные
+bin/
+obj/
+data/
+.vs/
+*.user
+*.suo
+*.pdb
+tests_temp*.db
