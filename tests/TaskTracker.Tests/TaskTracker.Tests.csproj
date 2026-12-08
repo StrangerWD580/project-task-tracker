@@ -1,0 +1,22 @@
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>TaskTracker.Tests</RootNamespace>
+    <AssemblyName>TaskTracker.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>..\..\bin\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <ProjectReference Include="..\..\src\TaskTracker.Core\TaskTracker.Core.csproj" />
+    <ProjectReference Include="..\..\src\TaskTracker.Data\TaskTracker.Data.csproj" />
+    <ProjectReference Include="..\..\src\TaskTracker.Services\TaskTracker.Services.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MiniNUnit.cs" />
+    <Compile Include="AllTests.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
