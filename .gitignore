@@ -7,3 +7,4 @@ data/
 *.suo
 *.pdb
 tests_temp*.db
+README_GIT.txt
